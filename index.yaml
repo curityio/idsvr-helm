@@ -2,6 +2,25 @@ apiVersion: v1
 entries:
   idsvr:
     - apiVersion: v1
+      appVersion: "11.7"
+      created: "2026-12-14T16:52:53.441442+02:00"
+      description: A Helm chart for Curity Identity Server
+      digest: bcb69feac4a9045a2b2391a69847354895235d669d1d34bb1931eee9c36ddc75
+      home: https://curity.io
+      icon: https://curity.io/images/curity-logo-landscape-white.png
+      keywords:
+        - iam
+        - oauth
+        - openid connect
+        - ldap
+        - sso
+        - saml
+        - scim
+      name: idsvr
+      urls:
+        - https://curityio.github.io/idsvr-helm/idsvr-0.13.30.tgz
+      version: 0.13.30
+    - apiVersion: v1
       appVersion: "11.6"
       created: "2026-11-02T12:47:00.836059+02:00"
       description: A Helm chart for Curity Identity Server
